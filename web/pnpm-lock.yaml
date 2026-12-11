@@ -229,8 +229,8 @@ importers:
         specifier: 0.31.11
         version: 0.31.11
       hono-takibi:
-        specifier: 0.35.25
-        version: 0.35.25(@types/node@26.6.11)(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))(@typespec/openapi@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))))(openapi-types@12.1.3)(redis@6.2.1)
+        specifier: 0.35.26
+        version: 0.35.26(@types/node@26.6.11)(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))(@typespec/openapi@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))))(openapi-types@12.1.3)(redis@6.2.1)
       npm-run-all2:
         specifier: 9.1.0
         version: 9.1.0
@@ -604,11 +604,11 @@ packages:
     peerDependencies:
       effect: ^4.0.0
 
-  '@effect/platform-node@4.1.5':
-    resolution: {integrity: sha512-tFnRvxF9EKc3oU17sDHj1JeLP+TL/IkaOEl3IUk2EjgMS0x7AWs0ioUXjdNKLb3Z1LdjVfMf/DxsNh9PW5FFAg==}
+  '@effect/platform-node@4.1.7':
+    resolution: {integrity: sha512-+hWmfkd5QtfeDKdCnyf+Vs/XK6lnNCfwXWMXWb6YOAyhAQC6qBvHNR5Tx6Lkk8l33eL8xAalHexXF64jL8ABiQ==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.1.5
+      effect: ^4.1.7
       redis: '>=5.1.0 <7.0.0'
 
   '@emnapi/core@1.10.0':
@@ -3005,8 +3005,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  effect@4.1.5:
-    resolution: {integrity: sha512-xyR20KhQI0vg2gD8ILUSQRTTESEYJ0JKdP+QD8J37xbwPTqXRxFM/l0+vUVD9fuSvoYruoTqyt33C4FZv1s4TQ==}
+  effect@4.1.7:
+    resolution: {integrity: sha512-8QUe2XO3auHF5r7+bfIDWxyXlLA0sso4Sia1QYP+vrYA7qb3sq1u2eJmhyXGmKc8yZ+TY2SNxPozeMdyKmWing==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -3216,8 +3216,8 @@ packages:
     resolution: {integrity: sha512-ej4AhfhfL2Q2zpMmLo7U1Uv9+PyhIZpgQLGT1F9miIGmiCJIoCgSmczFdrc97mWT4kVY72KA+WnnhJ5pghSvSg==}
     engines: {node: '>= 0.4'}
 
-  hono-takibi@0.35.25:
-    resolution: {integrity: sha512-hcVJx7fieMGEVfNiVQBAGK3KA0RivJ0YFpS3aJfX/06ef0qgXiT9DFQT3QUrR2kLnZWryOFN2Y8Mvd/aHe7CIg==}
+  hono-takibi@0.35.26:
+    resolution: {integrity: sha512-Ha8Gm7EfvjSFhi1vEU43eYofLg6ePBeA+TatY/d1QaNh25pgmzWEC1QdeWTYCND30IqoS72h2sfsmRaFaEDXzw==}
     hasBin: true
 
   hono@4.13.23:
@@ -4801,19 +4801,19 @@ snapshots:
 
   '@drizzle-team/brocli@0.10.2': {}
 
-  '@effect/platform-node-shared@4.0.0(effect@4.1.5)':
+  '@effect/platform-node-shared@4.0.0(effect@4.1.7)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.1.5
+      effect: 4.1.7
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.1.5(effect@4.1.5)(redis@6.2.1)':
+  '@effect/platform-node@4.1.7(effect@4.1.7)(redis@6.2.1)':
     dependencies:
-      '@effect/platform-node-shared': 4.0.0(effect@4.1.5)
-      effect: 4.1.5
+      '@effect/platform-node-shared': 4.0.0(effect@4.1.7)
+      effect: 4.1.7
       redis: 6.2.1
       undici: 8.13.1
     transitivePeerDependencies:
@@ -6454,7 +6454,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  effect@4.1.5: {}
+  effect@4.1.7: {}
 
   emoji-regex@10.6.0: {}
 
@@ -6782,13 +6782,13 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono-takibi@0.35.25(@types/node@26.6.11)(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))(@typespec/openapi@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))))(openapi-types@12.1.3)(redis@6.2.1):
+  hono-takibi@0.35.26(@types/node@26.6.11)(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))(@typespec/openapi@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))))(openapi-types@12.1.3)(redis@6.2.1):
     dependencies:
       '@apidevtools/swagger-parser': 13.1.0(openapi-types@12.1.3)
-      '@effect/platform-node': 4.1.5(effect@4.1.5)(redis@6.2.1)
+      '@effect/platform-node': 4.1.7(effect@4.1.7)(redis@6.2.1)
       '@typespec/compiler': 1.17.0(@types/node@26.6.11)
       '@typespec/openapi3': 1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))(@typespec/openapi@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))))
-      effect: 4.1.5
+      effect: 4.1.7
       oxc-parser: 0.158.0
       oxfmt: 0.78.0
     transitivePeerDependencies:
