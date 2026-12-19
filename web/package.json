@@ -9,7 +9,7 @@
     "@hono/zod-openapi": "1.6.4",
     "@opennextjs/cloudflare": "1.21.1",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.27",
+    "hono": "5.0.3",
     "next": "16.5.3",
     "prettier": "3.10.3",
     "react": "19.3.1",
