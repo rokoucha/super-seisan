@@ -190,7 +190,7 @@ importers:
     dependencies:
       '@hono/zod-openapi':
         specifier: 1.6.5
-        version: 1.6.5(hono@4.13.27)(zod@4.6.7)
+        version: 1.6.5(hono@4.13.28)(zod@4.6.7)
       '@opennextjs/cloudflare':
         specifier: 1.21.2
         version: 1.21.2(next@16.5.3(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.176.2(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.0.13(@types/node@26.6.12)(esbuild@0.28.2)(terser@5.46.0)(tsx@4.22.0)(yaml@2.9.1))))
@@ -198,8 +198,8 @@ importers:
         specifier: 0.45.4
         version: 0.45.4(@cloudflare/workers-types@5.20261217.1)
       hono:
-        specifier: 4.13.27
-        version: 4.13.27
+        specifier: 4.13.28
+        version: 4.13.28
       next:
         specifier: 16.5.3
         version: 16.5.3(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3230,8 +3230,8 @@ packages:
     resolution: {integrity: sha512-NSNE9tNgR9YotSvBeDhNqtbsR3YEfNP86Gj+h6ocBx8a6i0Td03QZViOrd/UYhHoMU+bRTmgLtUTKZcrf3wCKw==}
     hasBin: true
 
-  hono@4.13.27:
-    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   http-errors@2.0.1:
@@ -5140,17 +5140,17 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/zod-openapi@1.6.5(hono@4.13.27)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.5(hono@4.13.28)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.2(hono@4.13.27)(zod@4.6.7)
-      hono: 4.13.27
+      '@hono/zod-validator': 0.9.2(hono@4.13.28)(zod@4.6.7)
+      hono: 4.13.28
       openapi3-ts: 4.6.1
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.2(hono@4.13.27)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.2(hono@4.13.28)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.27
+      hono: 4.13.28
       zod: 4.6.7
 
   '@img/colour@1.1.0': {}
@@ -6793,7 +6793,7 @@ snapshots:
       - utf-8-validate
       - vite-plus
 
-  hono@4.13.27: {}
+  hono@4.13.28: {}
 
   http-errors@2.0.1:
     dependencies:
